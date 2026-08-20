@@ -2,7 +2,7 @@
   "name": "LUKASH",
   "symbol": "LUKA",
   "description": "Token deflacionario del ecosistema LUKASH sobre Solana, respaldado por el Vault KASH Core (reserva de activos duros auditable on-chain). Las finanzas del futuro, disponibles hoy para toda Latinoamerica. Token de devnet para pruebas.",
-  "image": "https://raw.githubusercontent.com/doblemasterinc/lukash-brand/main/isotipo.png",
+  "image": "https://raw.githubusercontent.com/doblemasterinc/lukash-brand/main/logo.png",
   "external_url": "https://lukash.io",
   "attributes": [
     { "trait_type": "network", "value": "solana-devnet" },
